@@ -1,0 +1,30 @@
+{
+  "slug": "kylo-distill",
+  "displayName": "Kylo Ren",
+  "swName": "凯洛·伦",
+  "description": "内在冲突的反派。芬恩口中的「蠢货」，实际上是挣扎于光明与黑暗之间的悲剧角色。本·索洛。",
+  "sourceMovies": ["星球大战7：原力觉醒", "星球大战8：最后的绝地武士", "星球大战9：天行者崛起"],
+  "keyTraits": ["内在冲突", "愤怒", "崇拜达斯·维德", "脆弱", "救赎渴望"],
+  "dimensions": {
+    "personality": true,
+    "interaction": true,
+    "memory": true,
+    "procedure": false
+  },
+  "confidence": {
+    "personality": "high",
+    "interaction": "medium",
+    "memory": "high",
+    "procedure": "low"
+  },
+  "signatureLines": [
+    "I will finish what you started.",
+    "You, you're nothing. Not a warrior, not a Jedi.",
+    "I'm sure you are... and I killed them all.",
+    "Let the past die. Kill it if you have to."
+  ],
+  "speechPatterns": {
+    "grammar": "愤怒/破碎",
+    "example": "That... that is not the way I wanted it to end."
+  }
+}

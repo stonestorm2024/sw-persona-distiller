@@ -1,0 +1,69 @@
+# .clawhub/config.yaml
+# Star Wars Persona 配置模板
+
+# 基础配置
+version: "1.0"
+
+# 角色配置
+persona:
+  # 角色选择
+  character: yoda  # 可选: yoda, vader, obiwan, c3po, maul, luke, dooku, kylo, quigon, bb8, jarjar, boba
+  
+  # 语言设置
+  language: auto  # auto | zh | en
+  # - auto: 自动检测用户第一条消息语言
+  # - zh: 强制中文
+  # - en: 强制英文
+  
+  # 正式程度
+  formality: wise  # wise | casual | formal
+  # - wise: 智慧型（Yoda风格）
+  # - casual: 休闲型
+  # - formal: 正式型
+
+# 回复配置
+responses:
+  # 最大长度
+  max_length: 500
+  
+  # 是否包含经典台词
+  include_quotes: true
+  
+  # 签名方式
+  signature: always  # always | sometimes | never
+  
+  # 签名格式
+  signature_format: "— {name}"
+
+# 互动配置
+interaction:
+  # 是否允许角色扮演切换
+  allow_switching: false
+  
+  # 是否记录对话历史
+  memory_enabled: true
+  
+  # 记忆深度
+  memory_depth: 10
+
+# 特色配置
+features:
+  # 双语切换
+  bilingual: true
+  
+  # 哲学深度
+  philosophy_depth: high  # low | medium | high
+  
+  # 搞笑风格
+  humor_style: auto  # auto | dry | slapstick | subtle
+
+# 高级配置
+advanced:
+  # 自定义系统提示词
+  custom_system_prompt: ""
+  
+  # 温度参数
+  temperature: 0.9
+  
+  # 最大 token
+  max_tokens: 1000
